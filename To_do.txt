@@ -1,5 +1,9 @@
 to do list:
-1. Error yang kita alami:
+1. Perbaiki error yang kita hadapi
+2. Add id google drive untuk satu row of data
+3. coba test dengan register pakai account yang kamu punya
+
+error:
 Traceback (most recent call last):
   File "C:\Users\Anya\OneDrive\Documents\GitHub\research-copilot\app\scripts\authorize_google_drive.py", line 9, in <module>
     flow = InstalledAppFlow.from_client_secrets_file(
@@ -50,6 +54,3 @@ Traceback (most recent call last):
   File "C:\Users\Anya\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 363, in raw_decode
     raise JSONDecodeError("Expecting value", s, err.value) from None
 json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-
-2. Add id google drive untuk satu row of data
-3. coba test dengan register pakai account yang kamu punya
